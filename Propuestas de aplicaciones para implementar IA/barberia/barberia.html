@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Black Crown Barbería</title>
+  <meta name="description" content="Barbería clásica: cortes, barba y afeitado con navaja. Reserva tu cita.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="barberia.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#inicio" class="logo">BLACK<span>CROWN</span></a>
+      <nav class="menu">
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#equipo">Barberos</a>
+        <a href="#horarios">Horarios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="#contacto" class="btn btn-small">Reservar</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Barbería clásica · Desde 2015</p>
+        <h1>Estilo que se nota.<br>Detalle que se siente.</h1>
+        <p class="hero-text">Cortes de precisión, arreglo de barba y afeitado tradicional con navaja en un ambiente donde te sientes en casa.</p>
+        <div class="hero-actions">
+          <a href="#contacto" class="btn">Reservar cita</a>
+          <a href="#servicios" class="btn btn-outline">Ver servicios</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section">
+      <div class="container">
+        <h2 class="section-title">Nuestros servicios</h2>
+        <p class="section-sub">Todo lo que necesitas para verte impecable.</p>
+        <div class="grid grid-3">
+          <article class="card">
+            <div class="card-icon">✂️</div>
+            <h3>Corte clásico</h3>
+            <p>Corte a tijera o máquina con acabado limpio y asesoría de estilo.</p>
+            <span class="price">$25.000</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">🧔</div>
+            <h3>Arreglo de barba</h3>
+            <p>Perfilado, recorte y toalla caliente para una barba definida.</p>
+            <span class="price">$18.000</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">🪒</div>
+            <h3>Afeitado con navaja</h3>
+            <p>Ritual tradicional con espuma, toalla caliente y bálsamo final.</p>
+            <span class="price">$30.000</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">👑</div>
+            <h3>Combo Corona</h3>
+            <p>Corte + barba + cejas. El paquete completo para salir listo.</p>
+            <span class="price">$40.000</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">👦</div>
+            <h3>Corte infantil</h3>
+            <p>Para los más pequeños, con paciencia y buen humor.</p>
+            <span class="price">$18.000</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎨</div>
+            <h3>Color y diseño</h3>
+            <p>Cubrimiento de canas, mechas y diseños personalizados.</p>
+            <span class="price">Desde $35.000</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="section section-dark">
+      <div class="container">
+        <h2 class="section-title">Galería</h2>
+        <p class="section-sub">Trabajos recientes de nuestros barberos.</p>
+        <div class="gallery">
+          <div class="gallery-item g1">Fade clásico</div>
+          <div class="gallery-item g2">Barba full</div>
+          <div class="gallery-item g3">Pompadour</div>
+          <div class="gallery-item g4">Navaja</div>
+          <div class="gallery-item g5">Diseño</div>
+          <div class="gallery-item g6">Corte infantil</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EQUIPO -->
+    <section id="equipo" class="section">
+      <div class="container">
+        <h2 class="section-title">Nuestros barberos</h2>
+        <p class="section-sub">Profesionales con años de oficio.</p>
+        <div class="grid grid-3">
+          <article class="team">
+            <div class="avatar">C</div>
+            <h3>Carlos</h3>
+            <p>Especialista en fades y cortes modernos.</p>
+          </article>
+          <article class="team">
+            <div class="avatar">A</div>
+            <h3>Andrés</h3>
+            <p>Maestro del afeitado con navaja y barbas.</p>
+          </article>
+          <article class="team">
+            <div class="avatar">J</div>
+            <h3>Julián</h3>
+            <p>Color, diseños y cortes infantiles.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HORARIOS -->
+    <section id="horarios" class="section section-dark">
+      <div class="container horarios">
+        <div>
+          <h2 class="section-title left">Horarios</h2>
+          <ul class="hours">
+            <li><span>Lunes a viernes</span><strong>9:00 a. m. – 8:00 p. m.</strong></li>
+            <li><span>Sábados</span><strong>9:00 a. m. – 9:00 p. m.</strong></li>
+            <li><span>Domingos</span><strong>10:00 a. m. – 4:00 p. m.</strong></li>
+          </ul>
+        </div>
+        <div class="promo">
+          <h3>Primera visita</h3>
+          <p>10% de descuento en tu primer servicio.</p>
+          <a href="#contacto" class="btn">Reclamar</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section">
+      <div class="container contact">
+        <div>
+          <h2 class="section-title left">Reserva tu cita</h2>
+          <p class="section-sub left">Déjanos tus datos y te confirmamos por WhatsApp.</p>
+          <ul class="contact-info">
+            <li>📍 Calle 00 # 00-00, Local 1</li>
+            <li>📞 +57 300 000 0000</li>
+            <li>✉️ hola@blackcrown.com</li>
+          </ul>
+        </div>
+        <form class="form" action="#" method="post">
+          <label>Nombre
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
+          </label>
+          <label>Teléfono
+            <input type="tel" name="telefono" placeholder="300 000 0000" required>
+          </label>
+          <label>Servicio
+            <select name="servicio">
+              <option>Corte clásico</option>
+              <option>Arreglo de barba</option>
+              <option>Afeitado con navaja</option>
+              <option>Combo Corona</option>
+              <option>Corte infantil</option>
+              <option>Color y diseño</option>
+            </select>
+          </label>
+          <label>Fecha y hora
+            <input type="datetime-local" name="fecha" required>
+          </label>
+          <button type="submit" class="btn">Solicitar cita</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="#inicio" class="logo">BLACK<span>CROWN</span></a>
+      <p>© 2026 Black Crown Barbería. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

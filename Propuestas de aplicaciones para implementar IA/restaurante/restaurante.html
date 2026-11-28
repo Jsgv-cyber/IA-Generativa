@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabor & Fuego Restaurante</title>
+  <meta name="description" content="Cocina de autor con ingredientes frescos. Mira el menú y reserva tu mesa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="restaurante.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#inicio" class="logo">Sabor <span>&</span> Fuego</a>
+      <nav class="menu">
+        <a href="#menu">Menú</a>
+        <a href="#historia">Nuestra historia</a>
+        <a href="#galeria">Galería</a>
+        <a href="#reservas">Reservas</a>
+      </nav>
+      <a href="#reservas" class="btn btn-small">Reservar mesa</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Cocina de autor · Ingredientes locales</p>
+        <h1>Sabores que cuentan una historia</h1>
+        <p class="hero-text">Platos preparados al fuego con productos frescos de temporada, en un ambiente cálido para compartir en buena compañía.</p>
+        <div class="hero-actions">
+          <a href="#reservas" class="btn">Reservar mesa</a>
+          <a href="#menu" class="btn btn-outline">Ver menú</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="section">
+      <div class="container">
+        <h2 class="section-title">Nuestro menú</h2>
+        <p class="section-sub">Una selección de lo que más piden nuestros clientes.</p>
+
+        <div class="menu-grid">
+          <div class="menu-col">
+            <h3 class="menu-cat">Entradas</h3>
+            <ul class="dishes">
+              <li>
+                <div class="dish-head"><span class="dish-name">Ceviche de la casa</span><span class="dots"></span><span class="dish-price">$28.000</span></div>
+                <p>Pescado fresco, limón, cilantro y ají suave.</p>
+              </li>
+              <li>
+                <div class="dish-head"><span class="dish-name">Burrata y tomates</span><span class="dots"></span><span class="dish-price">$32.000</span></div>
+                <p>Tomates asados, albahaca y aceite de oliva.</p>
+              </li>
+              <li>
+                <div class="dish-head"><span class="dish-name">Empanadas artesanales</span><span class="dots"></span><span class="dish-price">$18.000</span></div>
+                <p>Tres unidades con ají de la casa.</p>
+              </li>
+            </ul>
+
+            <h3 class="menu-cat">Postres</h3>
+            <ul class="dishes">
+              <li>
+                <div class="dish-head"><span class="dish-name">Volcán de chocolate</span><span class="dots"></span><span class="dish-price">$20.000</span></div>
+                <p>Centro fundido con helado de vainilla.</p>
+              </li>
+              <li>
+                <div class="dish-head"><span class="dish-name">Cheesecake de maracuyá</span><span class="dots"></span><span class="dish-price">$18.000</span></div>
+                <p>Base crujiente y salsa de fruta natural.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-col">
+            <h3 class="menu-cat">Platos fuertes</h3>
+            <ul class="dishes">
+              <li>
+                <div class="dish-head"><span class="dish-name">Lomo al carbón</span><span class="dots"></span><span class="dish-price">$58.000</span></div>
+                <p>Corte premium con papas rústicas y chimichurri.</p>
+              </li>
+              <li>
+                <div class="dish-head"><span class="dish-name">Salmón glaseado</span><span class="dots"></span><span class="dish-price">$54.000</span></div>
+                <p>Con puré de coliflor y vegetales salteados.</p>
+              </li>
+              <li>
+                <div class="dish-head"><span class="dish-name">Risotto de hongos</span><span class="dots"></span><span class="dish-price">$42.000</span></div>
+                <p>Arroz cremoso, parmesano y trufa. Opción vegetariana.</p>
+              </li>
+              <li>
+                <div class="dish-head"><span class="dish-name">Pollo al horno de leña</span><span class="dots"></span><span class="dish-price">$38.000</span></div>
+                <p>Marinado 24 horas, con ensalada fresca.</p>
+              </li>
+            </ul>
+
+            <h3 class="menu-cat">Bebidas</h3>
+            <ul class="dishes">
+              <li>
+                <div class="dish-head"><span class="dish-name">Limonada de coco</span><span class="dots"></span><span class="dish-price">$12.000</span></div>
+                <p>Cremosa y refrescante.</p>
+              </li>
+              <li>
+                <div class="dish-head"><span class="dish-name">Cóctel de la casa</span><span class="dots"></span><span class="dish-price">$26.000</span></div>
+                <p>Pregunta por la receta del día.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTORIA -->
+    <section id="historia" class="section section-alt">
+      <div class="container about">
+        <div class="about-art" aria-hidden="true">🔥</div>
+        <div>
+          <h2 class="section-title left">Nuestra historia</h2>
+          <p class="about-text">Nacimos de la pasión por cocinar con fuego y compartir la mesa. Trabajamos de la mano con productores locales para que cada plato tenga origen, frescura y carácter.</p>
+          <p class="about-text">Cada día, nuestro equipo prepara las recetas con técnicas tradicionales y un toque contemporáneo.</p>
+          <ul class="features">
+            <li><strong>100%</strong><span>ingredientes frescos</span></li>
+            <li><strong>Local</strong><span>proveedores de la región</span></li>
+            <li><strong>Leña</strong><span>cocción artesanal</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="section">
+      <div class="container">
+        <h2 class="section-title">Galería</h2>
+        <p class="section-sub">Un vistazo a nuestros platos y ambiente.</p>
+        <div class="gallery">
+          <div class="gallery-item g1">Lomo al carbón</div>
+          <div class="gallery-item g2">Nuestro salón</div>
+          <div class="gallery-item g3">Postres</div>
+          <div class="gallery-item g4">Cócteles</div>
+          <div class="gallery-item g5">Horno de leña</div>
+          <div class="gallery-item g6">Terraza</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVAS -->
+    <section id="reservas" class="section section-dark">
+      <div class="container contact">
+        <div>
+          <h2 class="section-title left light">Reserva tu mesa</h2>
+          <p class="section-sub left light">Te confirmamos por teléfono o WhatsApp.</p>
+          <ul class="contact-info">
+            <li>📍 Calle 00 # 00-00</li>
+            <li>📞 +57 300 000 0000</li>
+            <li>✉️ reservas@saborfuego.com</li>
+            <li>🕐 Mar–Dom · 12:00 m. – 10:00 p. m.</li>
+            <li>Cerrado los lunes</li>
+          </ul>
+        </div>
+        <form class="form" action="#" method="post">
+          <label>Nombre
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
+          </label>
+          <label>Teléfono
+            <input type="tel" name="telefono" placeholder="300 000 0000" required>
+          </label>
+          <div class="row">
+            <label>Fecha
+              <input type="date" name="fecha" required>
+            </label>
+            <label>Hora
+              <input type="time" name="hora" required>
+            </label>
+          </div>
+          <label>Personas
+            <select name="personas">
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8 o más</option>
+            </select>
+          </label>
+          <label>Comentarios
+            <textarea name="comentarios" rows="3" placeholder="Alergias, celebración, preferencias..."></textarea>
+          </label>
+          <button type="submit" class="btn">Confirmar reserva</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="#inicio" class="logo">Sabor <span>&</span> Fuego</a>
+      <p>© 2026 Sabor & Fuego Restaurante. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
